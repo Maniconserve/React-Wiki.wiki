@@ -49,3 +49,31 @@ Instead of building a full page as one large block, you divide it like this:
 
 Each of these components can be reused and managed independently.
 
+## Virtual DOM for Rendering
+
+The Virtual DOM is a lightweight copy of the real DOM (the actual UI in the browser).
+
+### How it works (Simple)
+
+* When something changes in the app, it first updates the **Virtual DOM**, not the real DOM.
+* Then it compares the new Virtual DOM with the previous one.
+* It finds only the differences.
+* Finally, it updates **only those parts** in the real DOM.
+
+### Why it is useful
+
+* Faster updates
+* Better performance
+* Avoids unnecessary re-rendering
+
+### Example
+
+If you change just one button text:
+
+* Traditional DOM → may reload the whole section
+* Virtual DOM → updates only that button
+
+### Summary
+
+Virtual DOM improves performance by updating only what is necessary instead of reloading the entire UI.
+
