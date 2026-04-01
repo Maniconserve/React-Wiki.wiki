@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>JSX — JavaScript Syntax Extension Wiki</h1>
+<!--StartFragment--><html><head></head><body>
 <p>JSX stands for <strong>JavaScript XML</strong>. It is a syntax extension to JavaScript that lets you write HTML-like markup directly inside JavaScript code. JSX is not valid JavaScript on its own — it gets compiled by <strong>Babel</strong> into regular JavaScript before the browser runs it.</p>
 <hr>
 <h2>🔀 The Evolution: 4 Ways to Render a Heading</h2>
