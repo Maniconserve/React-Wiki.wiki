@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1></h1>
+<!--StartFragment--><html><head></head><body>
 <h2>The Problem React Solves</h2>
 <p>Updating the real browser DOM is slow. Every time you change something — a counter, a name, a list — the browser has to repaint and reflow the page. If you update everything on every change, even the parts that didn't change, it becomes very slow for large UIs.</p>
 <hr>
@@ -184,9 +184,5 @@ Only changed nodes updated in real DOM
 <li>Different element types cause a <strong>full rebuild</strong>; same types cause <strong>partial updates</strong></li>
 <li>The <code>key</code> prop helps React correctly identify list items so it only updates what actually changed</li>
 </ul>
-<hr>
-<p><em>Part of the React Project Wiki — see also: <a href="https://claude.ai/chat/state-complete.md">State — Complete Guide</a> · <a href="https://claude.ai/chat/jsx-attributes-expressions.md">JSX Attributes &amp; Expressions</a></em></p></body></html><!--EndFragment-->
 </body>
-</html># React Reconciliation & the Diffing Algorithm
-
----
+</html>
