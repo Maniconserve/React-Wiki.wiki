@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Accessing Static Images in React</h1>
+<!--StartFragment--><html><head></head><body>
 <p>There are two places to store images in a React app, and each is accessed differently.</p>
 <hr>
 <h2>1. Images in the <code>public/</code> Folder</h2>
