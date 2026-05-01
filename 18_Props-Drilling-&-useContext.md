@@ -1,6 +1,3 @@
-# Props Drilling & useContext
-
----
 
 ## What is Props Drilling?
 
